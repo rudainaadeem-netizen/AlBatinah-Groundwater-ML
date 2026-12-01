@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 BASE = Path(__file__).parent
-MODEL_PATH = BASE / "groundwater_ec_random_forest.joblib"
+MODEL_PATH = BASE / "groundwater_ec_random_forest_small.joblib"
 DATA_PATH = BASE / "SYNTHETIC_Al_Batinah_Groundwater_Salinity_Training_Data.csv"
 METRICS_PATH = BASE / "model_metrics.json"
 
